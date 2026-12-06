@@ -356,6 +356,8 @@
 }
 
 .hp-pub-venue {
+  display: block;
+  margin-top: 2px;
   font-weight: 600;
   color: var(--accent);
 }
