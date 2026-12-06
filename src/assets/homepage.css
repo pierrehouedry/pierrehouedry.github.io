@@ -355,6 +355,11 @@
   color: var(--ink);
 }
 
+.hp-pub-venue {
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .hp-pub-summary {
   margin: 0;
   font-size: 15px;
@@ -441,6 +446,23 @@
   font-family: var(--mono);
   font-size: 12.5px;
   color: var(--muted);
+}
+
+/* Narrow screens: portrait above the text instead of below it */
+@media (max-width: 900px) {
+  .hp-hero {
+    gap: 24px;
+  }
+
+  .hp-portrait-col {
+    order: -1;
+    flex-basis: 100%;
+    justify-content: flex-start;
+  }
+
+  .hp-portrait {
+    width: 200px;
+  }
 }
 
 @media (max-width: 640px) {

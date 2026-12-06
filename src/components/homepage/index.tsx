@@ -340,7 +340,9 @@ const Homepage = ({ config }: { config: SanitizedConfig }) => {
                       {(pub.conferenceName || pub.journalName) && (
                         <>
                           {' · '}
-                          <i>{pub.conferenceName || pub.journalName}</i>
+                          <i className="hp-pub-venue">
+                            {pub.conferenceName || pub.journalName}
+                          </i>
                         </>
                       )}
                     </p>
