@@ -39,7 +39,7 @@ const CONFIG = {
     },
   },
   seo: {
-    title: 'Pierre Houedry',
+    title: 'Pierre Houédry',
     description:
       'Postdoctoral researcher at Inria Rennes working on graph machine learning, optimal transport and geometric learning.',
     imageURL: 'https://pierrehouedry.github.io/avatar.jpg',
@@ -130,7 +130,7 @@ const CONFIG = {
       linkLabel: 'arXiv',
       journalName: 'arXiv',
       authors:
-        'Pierre Houedry, Romain Tavenard, Nicolas Courty, Romaric Gaudel',
+        'Pierre Houédry, Romain Tavenard, Nicolas Courty, Romaric Gaudel',
       link: 'https://arxiv.org/abs/2610.13129',
       codeUrl: 'https://github.com/pierrehouedry/FastCDTW',
       year: '2026',
@@ -144,7 +144,7 @@ const CONFIG = {
       linkLabel: 'arXiv',
       journalName: 'arXiv',
       authors:
-        'Pierre Houedry, Iskander Legheraba, Léo Buecher, Nicolas Courty',
+        'Pierre Houédry, Iskander Legheraba, Léo Buecher, Nicolas Courty',
       link: 'https://arxiv.org/abs/2605.18389',
       year: '2026',
       description:
@@ -157,7 +157,7 @@ const CONFIG = {
       linkLabel: 'Paper',
       journalName: 'Stochastic Environmental Research and Risk Assessment',
       authors:
-        'M’Hammed Oudrane, Pierre Houedry, Valérie Monbet, Johann Lauthier, Houssam Al Azari',
+        'M’Hammed Oudrane, Pierre Houédry, Valérie Monbet, Johann Lauthier, Houssam Al Azari',
       link: 'https://link.springer.com/article/10.1007/s00477-026-03270-7',
       year: '2026',
       description:
@@ -170,7 +170,7 @@ const CONFIG = {
       linkLabel: 'arXiv',
       conferenceName: 'NeurIPS 2025',
       authors:
-        'Pierre Houedry, Nicolas Courty, Florestan Martin-Baillon, Laetitia Chapel, Titouan Vayer',
+        'Pierre Houédry, Nicolas Courty, Florestan Martin-Baillon, Laetitia Chapel, Titouan Vayer',
       link: 'https://arxiv.org/abs/2505.21073',
       codeUrl: 'https://github.com/pierrehouedry/DifferentiableHyperbolicity',
       year: '2025',
@@ -183,7 +183,7 @@ const CONFIG = {
       type: 'journal',
       linkLabel: 'Paper',
       journalName: 'Methods in Ecology and Evolution',
-      authors: 'David Martin, Pierre Houedry, Frédéric Derbré, Valérie Monbet',
+      authors: 'David Martin, Pierre Houédry, Frédéric Derbré, Valérie Monbet',
       link: 'https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210x.70223',
       codeUrl: 'https://github.com/pierrehouedry/BiomeSampler',
       year: '2025',
@@ -195,7 +195,7 @@ const CONFIG = {
       type: 'journal',
       linkLabel: 'arXiv',
       journalName: 'Tokyo Journal of Mathematics, vol. 49, no. 2 (to appear)',
-      authors: 'Pierre Houedry',
+      authors: 'Pierre Houédry',
       link: 'https://arxiv.org/abs/2309.13277',
       year: '2024',
       description:
