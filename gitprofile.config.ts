@@ -25,15 +25,17 @@ const CONFIG = {
       },
       manual: {
         // Properties for manually specifying projects
-        projects: ['pierrehouedry/BiomeSampler','pierrehouedry/DifferentiableHyperbolicity','pierrehouedry/FastCDTW'], // List of repository names to display. example: ['arifszn/my-project1', 'arifszn/my-project2']
+        projects: [
+          'pierrehouedry/BiomeSampler',
+          'pierrehouedry/DifferentiableHyperbolicity',
+          'pierrehouedry/FastCDTW',
+        ], // List of repository names to display. example: ['arifszn/my-project1', 'arifszn/my-project2']
       },
     },
     external: {
       header: 'My Projects',
       // To hide the `External Projects` section, keep it empty.
-      projects: [
-
-      ],
+      projects: [],
     },
   },
   seo: {
@@ -61,11 +63,13 @@ const CONFIG = {
     email: 'pierre.houedry@irisa.fr',
   },
   resume: {
-    fileUrl:
-      '', // Empty fileUrl will hide the `Download Resume` button.
+    fileUrl: '', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
-  'Optimal Transport', 'Geometric Learning', 'Algebraic Geometry', 'Graph Machine Learning',
+    'Optimal Transport',
+    'Geometric Learning',
+    'Algebraic Geometry',
+    'Graph Machine Learning',
   ],
   experiences: [
     {
@@ -88,11 +92,9 @@ const CONFIG = {
       from: '2023',
       to: '2024',
       companyLink: '',
-    }
+    },
   ],
-  certifications: [
-
-  ],
+  certifications: [],
   educations: [
     {
       institution: 'Univ. Caen Normandie',
@@ -121,75 +123,84 @@ const CONFIG = {
       '<p>I am a postdoctoral researcher at Inria Rennes working with <a href="https://tvayer.github.io" target="_blank" rel="noopener noreferrer">Titouan Vayer</a>. Before that, I was a postdoc in the OBELIX team at IRISA Vannes with <a href="https://ncourty.github.io" target="_blank" rel="noopener noreferrer">Nicolas Courty</a>.</p><p>I received my PhD in Mathematics from the University of Caen Normandie in 2023, advised by <a href="https://www.bernardlestum.com" target="_blank" rel="noopener noreferrer">Bernard Le Stum</a> and <a href="https://poineau.users.lmno.cnrs.fr" target="_blank" rel="noopener noreferrer">Jérôme Poineau</a>, on twisted differential operators in several variables and their applications to p-adic cohomology.</p>',
   },
   publications: [
-{
-  title: 'Fast Gradient-Based Approximation of Continuous Dynamic Time Warping',
-  type: 'preprint',
-  linkLabel: 'arXiv',
-  journalName: 'arXiv',
-  authors: 'Pierre Houedry, Romain Tavenard, Nicolas Courty, Romaric Gaudel',
-  link: 'https://arxiv.org/abs/2610.13129',
-  codeUrl: 'https://github.com/pierrehouedry/FastCDTW',
-  year: '2026',
-  description:
-    'A GPU-friendly approximate solver for Continuous DTW, with exact closed-form gradients for piecewise-linear warpings and an unbiased Monte Carlo estimator for smooth ones.',
-},
-  {
-  title: 'Spherical Harmonic Optimal Transport: Application to Climate Models Comparisons',
-  type: 'preprint',
-  linkLabel: 'arXiv',
-  journalName: 'arXiv',
-  authors: 'Pierre Houedry, Iskander Legheraba, Léo Buecher, Nicolas Courty',
-  link: 'https://arxiv.org/abs/2605.18389',
-  year: '2026',
-  description:
-    'A fast spherical Sinkhorn algorithm exploiting harmonic analysis on the 2-sphere, with theoretical guarantees and applications to climate model evaluation.',
-},
-{
-  title: 'Regularized LSTM models for cleaning multivariate time series from low-cost sensors for pollen detection in the air',
-  type: 'journal',
-  linkLabel: 'Paper',
-  journalName: 'Stochastic Environmental Research and Risk Assessment',
-  authors: 'M’Hammed Oudrane, Pierre Houedry, Valérie Monbet, Johann Lauthier, Houssam Al Azari',
-  link: 'https://link.springer.com/article/10.1007/s00477-026-03270-7',
-  year: '2026',
-  description:
-'A reference-regularized LSTM autoencoder framework for anomaly correction in multivariate low-cost pollen-sensor time series.'
-},
-{
-  title: 'Bridging Arbitrary and Tree Metrics via Differentiable Gromov Hyperbolicity',
-  type: 'conference',
-  linkLabel: 'arXiv',
-  conferenceName: 'NeurIPS 2025',
-  authors: 'Pierre Houedry, Nicolas Courty, Florestan Martin-Baillon, Laetitia Chapel, Titouan Vayer',
-  link: 'https://arxiv.org/abs/2505.21073',
-  codeUrl: 'https://github.com/pierrehouedry/DifferentiableHyperbolicity',
-  year: '2025',
-  description:
-    'DeltaZero: a differentiable method to approximate metric spaces with tree metrics using smooth δ-hyperbolicity.',
-},
-{
-  title: 'A conceptual framework for revealing minor bacterial signals in microbiome data through guided data transformation',
-  type: 'journal',
-  linkLabel: 'Paper',
-  journalName: 'Methods in Ecology and Evolution',
-  authors: 'David Martin, Pierre Houedry, Frédéric Derbré, Valérie Monbet',
-  link: 'https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210x.70223',
-  codeUrl: 'https://github.com/pierrehouedry/BiomeSampler',
-  year: '2025',
-  description:
-    'A data transformation that downweights dominant gut bacteria to better reveal minor signals linked to host health and improve machine learning analyses.',
-},
-{
-  title: 'Twisted calculus in several variables',
-  type: 'journal',
-  linkLabel: 'arXiv',
-  journalName: 'Tokyo Journal of Mathematics, vol. 49, no. 2 (to appear)',
-  authors: 'Pierre Houedry',
-  link: 'https://arxiv.org/abs/2309.13277',
-  year: '2024',
-  description:
-    'New notions and a formal framework for twisted differential operators in several variables.',
-},
+    {
+      title:
+        'Fast Gradient-Based Approximation of Continuous Dynamic Time Warping',
+      type: 'preprint',
+      linkLabel: 'arXiv',
+      journalName: 'arXiv',
+      authors:
+        'Pierre Houedry, Romain Tavenard, Nicolas Courty, Romaric Gaudel',
+      link: 'https://arxiv.org/abs/2610.13129',
+      codeUrl: 'https://github.com/pierrehouedry/FastCDTW',
+      year: '2026',
+      description:
+        'A GPU-friendly approximate solver for Continuous DTW, with exact closed-form gradients for piecewise-linear warpings and an unbiased Monte Carlo estimator for smooth ones.',
+    },
+    {
+      title:
+        'Spherical Harmonic Optimal Transport: Application to Climate Models Comparisons',
+      type: 'preprint',
+      linkLabel: 'arXiv',
+      journalName: 'arXiv',
+      authors:
+        'Pierre Houedry, Iskander Legheraba, Léo Buecher, Nicolas Courty',
+      link: 'https://arxiv.org/abs/2605.18389',
+      year: '2026',
+      description:
+        'A fast spherical Sinkhorn algorithm exploiting harmonic analysis on the 2-sphere, with theoretical guarantees and applications to climate model evaluation.',
+    },
+    {
+      title:
+        'Regularized LSTM models for cleaning multivariate time series from low-cost sensors for pollen detection in the air',
+      type: 'journal',
+      linkLabel: 'Paper',
+      journalName: 'Stochastic Environmental Research and Risk Assessment',
+      authors:
+        'M’Hammed Oudrane, Pierre Houedry, Valérie Monbet, Johann Lauthier, Houssam Al Azari',
+      link: 'https://link.springer.com/article/10.1007/s00477-026-03270-7',
+      year: '2026',
+      description:
+        'A reference-regularized LSTM autoencoder framework for anomaly correction in multivariate low-cost pollen-sensor time series.',
+    },
+    {
+      title:
+        'Bridging Arbitrary and Tree Metrics via Differentiable Gromov Hyperbolicity',
+      type: 'conference',
+      linkLabel: 'arXiv',
+      conferenceName: 'NeurIPS 2025',
+      authors:
+        'Pierre Houedry, Nicolas Courty, Florestan Martin-Baillon, Laetitia Chapel, Titouan Vayer',
+      link: 'https://arxiv.org/abs/2505.21073',
+      codeUrl: 'https://github.com/pierrehouedry/DifferentiableHyperbolicity',
+      year: '2025',
+      description:
+        'DeltaZero: a differentiable method to approximate metric spaces with tree metrics using smooth δ-hyperbolicity.',
+    },
+    {
+      title:
+        'A conceptual framework for revealing minor bacterial signals in microbiome data through guided data transformation',
+      type: 'journal',
+      linkLabel: 'Paper',
+      journalName: 'Methods in Ecology and Evolution',
+      authors: 'David Martin, Pierre Houedry, Frédéric Derbré, Valérie Monbet',
+      link: 'https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210x.70223',
+      codeUrl: 'https://github.com/pierrehouedry/BiomeSampler',
+      year: '2025',
+      description:
+        'A data transformation that downweights dominant gut bacteria to better reveal minor signals linked to host health and improve machine learning analyses.',
+    },
+    {
+      title: 'Twisted calculus in several variables',
+      type: 'journal',
+      linkLabel: 'arXiv',
+      journalName: 'Tokyo Journal of Mathematics, vol. 49, no. 2 (to appear)',
+      authors: 'Pierre Houedry',
+      link: 'https://arxiv.org/abs/2309.13277',
+      year: '2024',
+      description:
+        'New notions and a formal framework for twisted differential operators in several variables.',
+    },
   ],
   googleAnalytics: {
     id: '', // GA3 tracking id/GA4 tag id UA-XXXXXXXXX-X | G-XXXXXXXXXX
