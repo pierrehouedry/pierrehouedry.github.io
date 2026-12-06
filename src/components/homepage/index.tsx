@@ -98,22 +98,14 @@ const MailIcon = () => (
   </svg>
 );
 
-const ArrowIcon = () => (
-  <svg {...ICON_PROPS} width={16} height={16}>
-    <path d="M5 12h14" />
-    <path d="m12 5 7 7-7 7" />
-  </svg>
-);
-
 const TYPE_LABELS: Record<string, { one: string; many: string }> = {
   preprint: { one: 'Preprint', many: 'Preprints' },
   journal: { one: 'Journal', many: 'Journals' },
   conference: { one: 'Conference', many: 'Conference' },
 };
 
-const SectionTitle = ({ num, name }: { num: number; name: string }) => (
+const SectionTitle = ({ name }: { name: string }) => (
   <h2 className="hp-section-title">
-    <span className="hp-section-num">{String(num).padStart(2, '0')}</span>
     <span className="hp-section-name">{name}</span>
   </h2>
 );
@@ -173,15 +165,12 @@ const Homepage = ({ config }: { config: SanitizedConfig }) => {
 
   const sections = [
     'about',
-    config.skills.length ? 'interests' : '',
     publications.length ? 'publications' : '',
     config.experiences.length || config.educations.length ? 'resume' : '',
     emailUrl || linkedinUrl ? 'contact' : '',
   ].filter(Boolean);
-  const num = (id: string) => sections.indexOf(id) + 1;
   const sectionName: Record<string, string> = {
     about: 'About',
-    interests: 'Interests',
     publications: 'Publications',
     resume: 'Resume',
     contact: 'Contact',
@@ -242,8 +231,8 @@ const Homepage = ({ config }: { config: SanitizedConfig }) => {
             <div className="hp-buttons">
               {emailUrl && (
                 <a className="hp-btn hp-btn-primary" href={emailUrl}>
-                  Get in touch
-                  <ArrowIcon />
+                  <MailIcon />
+                  Email
                 </a>
               )}
               <a className="hp-btn" href={githubUrl}>
@@ -287,7 +276,7 @@ const Homepage = ({ config }: { config: SanitizedConfig }) => {
         </section>
 
         <section id="about" className="hp-section">
-          <SectionTitle num={num('about')} name="About" />
+          <SectionTitle name="About" />
           <div className="hp-section-body">
             {config.about.descriptionHtml ? (
               <div
@@ -301,30 +290,20 @@ const Homepage = ({ config }: { config: SanitizedConfig }) => {
                 <p>{config.about.description}</p>
               </div>
             )}
+            {config.skills.length > 0 && (
+              <p className="hp-interests">
+                <span className="hp-interests-label">Interests</span>
+                <span className="hp-interests-list">
+                  {config.skills.join(' · ')}
+                </span>
+              </p>
+            )}
           </div>
         </section>
 
-        {config.skills.length > 0 && (
-          <section id="interests" className="hp-section">
-            <SectionTitle num={num('interests')} name="Interests" />
-            <div className="hp-section-body hp-interests">
-              {config.skills.map((skill, i) => (
-                <Fragment key={skill}>
-                  {i > 0 && (
-                    <span className="hp-interests-sep" aria-hidden="true">
-                      /
-                    </span>
-                  )}
-                  <span>{skill}</span>
-                </Fragment>
-              ))}
-            </div>
-          </section>
-        )}
-
         {publications.length > 0 && (
           <section id="publications" className="hp-section">
-            <SectionTitle num={num('publications')} name="Publications" />
+            <SectionTitle name="Publications" />
             <div className="hp-section-body">
               {filters.length > 2 && (
                 <div
@@ -401,7 +380,7 @@ const Homepage = ({ config }: { config: SanitizedConfig }) => {
 
         {sections.includes('resume') && (
           <section id="resume" className="hp-section">
-            <SectionTitle num={num('resume')} name="Resume" />
+            <SectionTitle name="Resume" />
             <div className="hp-section-body hp-resume">
               {config.experiences.length > 0 && (
                 <div className="hp-resume-col">
@@ -439,7 +418,7 @@ const Homepage = ({ config }: { config: SanitizedConfig }) => {
 
         {sections.includes('contact') && (
           <section id="contact" className="hp-section">
-            <SectionTitle num={num('contact')} name="Contact" />
+            <SectionTitle name="Contact" />
             <div className="hp-section-body hp-contact">
               {hero.contactLine && (
                 <p className="hp-contact-line">

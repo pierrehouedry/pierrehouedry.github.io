@@ -115,7 +115,7 @@ const CONFIG = {
       'I work on graph machine learning, optimal transport and geometric learning, after a PhD on p-adic cohomology.',
     photo: '/avatar.jpg',
     location: 'Rennes, France',
-    contactLine: 'Curious about anything — let’s chat.',
+    contactLine: 'I am curious about anything — let’s chat.',
   },
   about: {
     title: 'About',
