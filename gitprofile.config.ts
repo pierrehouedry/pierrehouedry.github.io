@@ -112,7 +112,7 @@ const CONFIG = {
   hero: {
     headline: 'Postdoctoral researcher · Inria Rennes',
     tagline:
-      'I work on graph machine learning, optimal transport and geometric learning, after a PhD on p-adic differential equationsg. I am particularly interested in hierarchical structures.',
+      'I work on graph machine learning, optimal transport and geometric learning, after a PhD on p-adic differential equations. I am particularly interested in hierarchical structures.',
     photo: '/avatar.jpg',
     location: 'Rennes, France',
     contactLine: 'I am curious about anything — let’s chat.',
